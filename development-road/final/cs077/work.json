@@ -27,7 +27,7 @@
     "ai": "Claude",
     "aiVerify": "Run tests, inspect code, compare sources",
     "notes": "Arcade game, we already understand the story and the requirements",
-    "plan": "We chose this because uilding from previous pipeline for refinement",
+    "plan": "We chose this because of it would be easier to be building from previous pipeline for refinement",
     "availability": "",
     "service": "",
     "supportMode": "team",
