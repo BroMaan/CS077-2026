@@ -129,11 +129,11 @@
     },
     "evidence": {},
     "dailyDraft": {
-      "meeting": "CS077-2026-11-30",
-      "worked": "I fixed the beacons and added the main menu with buttons",
-      "next": "I will work on adding a save and load feature",
-      "blocker": "Github not loading saves right",
-      "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Project/PilotCat"
+      "meeting": "CS077-2026-12-02",
+      "worked": "Today I started working on the boss fight.",
+      "next": "",
+      "blocker": "",
+      "evidence": ""
     },
     "requirements": [
       {
