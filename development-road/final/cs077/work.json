@@ -129,11 +129,11 @@
     },
     "evidence": {},
     "dailyDraft": {
-      "meeting": "CS077-2026-12-02",
-      "worked": "Today I started working on the boss fight. I got the main structure of the boss fight to run and added the model. I accidentally exported the files in the wrong place and had to fix some scripts but now its working.",
-      "next": "Next I will finish up the boss fight then begin work on the save and load feature.",
-      "blocker": "Nothing is stopping me B)",
-      "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale"
+      "meeting": "CS077-2026-12-09",
+      "worked": "We received the artwork for the title and so I added it to the project on the main menu.",
+      "next": "",
+      "blocker": "",
+      "evidence": ""
     },
     "requirements": [
       {
