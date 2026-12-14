@@ -131,9 +131,9 @@
     "dailyDraft": {
       "meeting": "CS077-2026-12-09",
       "worked": "We received the artwork for the title and so I added it to the project on the main menu.",
-      "next": "",
-      "blocker": "",
-      "evidence": ""
+      "next": "The next task will be to add the finishing touches to the game.",
+      "blocker": "We had to wait on one of the team members for the artwork.",
+      "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale"
     },
     "requirements": [
       {
@@ -227,7 +227,7 @@
         "title": "World Story",
         "owner": "Vinh Khang Nguyen Pham",
         "due": "2026-11-18T23:59",
-        "done": true,
+        "done": false,
         "result": "Character Dialogs",
         "description": "Understanding of the world's story",
         "nodeId": "a8ea11a7-c709-4734-9c37-7f1644dc02ac",
@@ -462,6 +462,34 @@
         "worked": "Today I started working on the boss fight. I got the main structure of the boss fight to run and added the model. I accidentally exported the files in the wrong place and had to fix some scripts but now its working.",
         "next": "Next I will finish up the boss fight then begin work on the save and load feature.",
         "blocker": "Nothing is stopping me B)",
+        "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale",
+        "tasks": [
+          {
+            "title": "Project core/foundation",
+            "due": "2026-11-18T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Playable Prototype",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Automated Regression Tests",
+            "due": "2026-12-14T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "revision": 1,
+        "worked": "We received the artwork for the title and so I added it to the project on the main menu.",
+        "next": "The next task will be to add the finishing touches to the game.",
+        "blocker": "We had to wait on one of the team members for the artwork.",
         "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale",
         "tasks": [
           {
