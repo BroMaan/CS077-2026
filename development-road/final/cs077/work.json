@@ -129,10 +129,16 @@
     },
     "evidence": {
       "core": {
-        "result": "",
-        "test": "",
+        "result": "Pilot Cat runs start to finish in Unity 6.6, from the MainMenu scene into MainScene. On the main menu you can pick a difficulty (Easy, Normal or Hard) and open the controls page. In flight you steer with WASD while the plane banks, and shoot with Space. The gun has an overheat bar, and it doesn't heat up during the Cat Nip Barrage. Watch Dog enemies weave and spawn spaced out. You collect Cat Nip and manage it in the cargo/inventory menu. Your position on screen gives a ×1, ×2 or ×3 score bonus, and difficulty multiplies the score. The run ends with a boss fight against BossDogg and a win or \"Shot Down\" ending. Progress saving and settings that persist both work. The game rules live in their own PilotCat.Core assembly, covered by 66 automated EditMode tests that all pass.",
+        "test": "Overheat (OverheatTests.TwelfthShot_Overheats): fire 12 shots in a row → shots 1–11 fire, the 12th fires and locks the gun, the 13th is blocked → observed exactly that; the test passes.\nScore zones, edge case (ScoreRulesTests.ZoneEdges_LandInTheRightThird): x = −4.01, −3.99, 0.99, 1.01 → ×1, ×2, ×2, ×3 → observed the same; passes.\nFull suite: Test Runner → Run All in EditMode → 66 tests, 0 failed → observed all green (see the R10 screenshots).",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale",
         "done": true
+      },
+      "save": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R02_Save_And_Restore_Progress",
+        "done": false
       }
     },
     "dailyDraft": {
