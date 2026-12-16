@@ -143,7 +143,13 @@
       "external": {
         "result": "",
         "test": "",
-        "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R13_External_Playtest_And_Revision",
+        "link": "",
+        "done": false
+      },
+      "tests": {
+        "result": "Pilot Cat has 66 automated EditMode tests (NUnit, Unity Test Runner) in 10 test files under Assets/Tests. They cover the cargo hold, mission states and endings, health, difficulty, score zones and multipliers, gun overheat, enemy weaving and enemy spacing. The game rules are plain C# in their own PilotCat.Core assembly, so the tests run without playing the game. Each set of rules has normal tests (expected use), boundary tests (the exact edges, like the 50th vs 51st Cat Nip) and failure tests (bad input, like negative amounts or broken settings). Every test is labeled Normal, Boundary or Failure in a comment. All tests pass with Run All, and they act as regression tests: if a change breaks a rule, the matching test turns red.",
+        "test": "Normal (CargoHoldTests.UseShield_WithThreeFish_UsesAllThree): hold has 3 fish → use the shield → shield works and 0 fish are left → observed: pass.\nBoundary (CargoHoldTests.AddCatNip_AtCapacity_50thAccepted_51stRefused): fill to 49 Cat Nip, add 1, then 1 more → the 50th is accepted, the 51st is refused and the count stays 50 → observed: pass.\nFailure (CargoHoldTests.AddNegativeAmount_IsRefused): add a negative amount of Cat Nip → refused, hold unchanged → observed: pass.\nFull suite: Test Runner → EditMode → Run All → all green, 0 failed → observed: all passed (Evidence/R10_Automated_Regression_Tests).",
+        "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R10_Automated_Regression_Tests",
         "done": true
       }
     },
