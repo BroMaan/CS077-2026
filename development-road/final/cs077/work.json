@@ -127,7 +127,14 @@
       "personal": "I am working on the Game development.",
       "questions": "None for now."
     },
-    "evidence": {},
+    "evidence": {
+      "core": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale",
+        "done": false
+      }
+    },
     "dailyDraft": {
       "meeting": "CS077-2026-12-09",
       "worked": "We received the artwork for the title and so I added it to the project on the main menu.",
