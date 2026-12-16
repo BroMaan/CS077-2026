@@ -160,9 +160,9 @@
       }
     },
     "dailyDraft": {
-      "meeting": "CS077-2026-12-14",
-      "worked": "Added some minor tweaks to the project.",
-      "next": "I will continue to improve and work on the project so it's ready for submission.",
+      "meeting": "CS077-2026-12-07",
+      "worked": "Added difficulty settings to the game that persist.",
+      "next": "I will implement way to stop camping on the left side of the screen.",
       "blocker": "",
       "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Project/PilotCat"
     },
@@ -576,6 +576,34 @@
         "revision": 1,
         "worked": "Added some minor tweaks to the project.",
         "next": "I will continue to improve and work on the project so it's ready for submission.",
+        "blocker": "",
+        "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Project/PilotCat",
+        "tasks": [
+          {
+            "title": "Project core/foundation",
+            "due": "2026-11-18T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Playable Prototype",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Automated Regression Tests",
+            "due": "2026-12-14T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "revision": 1,
+        "worked": "Added difficulty settings to the game that persist.",
+        "next": "I will implement way to stop camping on the left side of the screen.",
         "blocker": "",
         "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Project/PilotCat",
         "tasks": [
