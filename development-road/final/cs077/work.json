@@ -135,10 +135,16 @@
         "done": true
       },
       "save": {
-        "result": "",
-        "test": "",
+        "result": "During a flight, Pause → Save stores the run's progress: Cat Nip, fish snacks, kills, the plane's position and whether the shield is up. It's saved as JSON in PlayerPrefs, so it's still there after the game is closed. When the game is reopened, the main menu's Load button only works if a save exists, and loading puts every saved value back and shows \"Progress Loaded!\". Bad or missing saves are handled. With no save, Load is greyed out and shows \"No saved game found!\", and the game starts a fresh run. Loaded Cat Nip is capped at the mission goal, and zero or negative Cat Nip and fish counts are ignored. Saving is blocked during the briefing, after the game ends, and during the boss fight (\"Cannot save during boss fight!\").",
+        "test": "Close and reopen: collect Cat Nip, fish and kills → Pause → Save → quit → reopen → Load → the same Cat Nip, fish, kills, plane position and shield come back → observed: all restored, \"Progress Loaded!\" (Evidence/R02_Save_And_Restore_Progress/Save.mp4).\nNo save: fresh install, no save → main menu → Load is greyed out and no old progress loads → observed: greyed out.\nSave during the boss: Pause → Save while fighting the boss → nothing is saved and a warning shows → observed: \"Cannot save during boss fight!\"",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R02_Save_And_Restore_Progress",
         "done": false
+      },
+      "external": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R13_External_Playtest_And_Revision",
+        "done": true
       }
     },
     "dailyDraft": {
