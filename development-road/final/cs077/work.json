@@ -160,11 +160,11 @@
       }
     },
     "dailyDraft": {
-      "meeting": "CS077-2026-12-09",
-      "worked": "We received the artwork for the title and so I added it to the project on the main menu.",
-      "next": "The next task will be to add the finishing touches to the game.",
-      "blocker": "We had to wait on one of the team members for the artwork.",
-      "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale"
+      "meeting": "CS077-2026-12-16",
+      "worked": "Filling in the evidence for the requirements.",
+      "next": "submit the final project.",
+      "blocker": "",
+      "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main"
     },
     "requirements": [
       {
@@ -522,6 +522,34 @@
         "next": "The next task will be to add the finishing touches to the game.",
         "blocker": "We had to wait on one of the team members for the artwork.",
         "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale",
+        "tasks": [
+          {
+            "title": "Project core/foundation",
+            "due": "2026-11-18T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Playable Prototype",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Automated Regression Tests",
+            "due": "2026-12-14T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "revision": 1,
+        "worked": "Filling in the evidence for the requirements.",
+        "next": "submit the final project.",
+        "blocker": "",
+        "evidence": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main",
         "tasks": [
           {
             "title": "Project core/foundation",
